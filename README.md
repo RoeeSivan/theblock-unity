@@ -153,8 +153,8 @@ graph, the police route graph, roof spots, the NavMesh. **The runtime casts no r
 
 | Path | What |
 | --- | --- |
-| `Assets/Scripts/` | All runtime code - 133 files, none of which reference `UnityEditor` |
-| `Assets/Editor/` | The build toolchain - 42 files under **The Block →** in the menu bar |
+| `Assets/Scripts/` | All runtime code - 163 files, none of which touch `UnityEditor` outside an `#if UNITY_EDITOR` guard |
+| `Assets/Editor/` | The build toolchain - 54 files under **The Block →** in the menu bar |
 | `Assets/Scenes/` | `Boot.unity` (index 0) and `World.unity` (index 1) |
 | `tools/` | Offline asset scripts (glb webp→png, etc.) |
 | `tools/kanban/` | The kanban board's dataset and the scripts that publish and screenshot it |

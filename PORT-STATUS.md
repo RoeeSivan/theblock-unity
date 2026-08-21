@@ -2472,7 +2472,7 @@ vanishes - that is what this ledger exists to stop, so it lives here.**
 | 6 | …a recording of the whole project running, all features, good resolution | ✗ - needs U30a |
 | 7 | Video on Google Drive, anyone-with-link | ✗ |
 | 8 | Moodle: a PDF holding video link + repo link + kanban screenshot | ✗ |
-| 9 | Moodle: source as `finalproject.zip` | ✅ **solved - 898 KB** |
+| 9 | Moodle: source as `finalproject.zip` | ✅ **solved - 4.0 MB / 537 entries, re-cut 2026-08-21** with `docs/`, `README.md` and a lecturer-facing `WHATS-IN-THIS-ZIP.md` at the zip root that says what is left out and where it lives. Recipe: `zip -r ~/Desktop/finalproject.zip Assets/Scripts Assets/Editor ProjectSettings Packages tools docs README.md WHATS-IN-THIS-ZIP.md CLAUDE.md PORT-STATUS.md -x '*.DS_Store'` |
 
 **Measured, so nobody re-derives it:**
 
@@ -2484,7 +2484,11 @@ vanishes - that is what this ledger exists to stop, so it lives here.**
 - **The zip is solved and it is not the obvious answer.** A whole-tree zip is 1.66 GiB across 1,262
   tracked files - no Moodle takes that. But `Assets/Scripts` + `Assets/Editor` + `ProjectSettings` +
   `Packages` + `tools` + the two `.md` files is **898 KB / 427 files**, and that IS the source: the
-  2.2 GB in `Assets/Models` is third-party art. Measured 2026-08-16.
+  2.2 GB in `Assets/Models` is third-party art. Measured 2026-08-16. **Re-measured 2026-08-21:**
+  1.3 MB / 503 files for the same recipe, **4.0 MB / 537 entries** with `docs/`, `README.md` and
+  `WHATS-IN-THIS-ZIP.md` added - that is the one on Moodle. For scale, the other candidates the same
+  day: git-tracked tree 1.20 GB, openable project (`Assets`+`ProjectSettings`+`Packages`) 2.54 GB
+  zipped / 3.51 GB raw, the macOS `.app` 1.09 GB, the whole folder with `Library/` 25 GB.
 - `theblock-unity` is 101 commits over 2026-08-12→16; `Finalproject` is 110 from 2026-04-17. **The
   user's call: invite the instructor to both.** The four-day history is not hidden, it is the second
   half of a pivot whose first half is in the other repo.
